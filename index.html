@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cabinet Dentaire Hilaire</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Loader -->
+  <div id="loader">
+    <div class="spinner"></div>
+    <span>Chargement...</span>
+  </div>
+
+  <!-- Menu -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Cabinet Hilaire</div>
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#equipe">Notre Équipe</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Accueil -->
+  <section id="accueil" class="section accueil-section">
+    <div class="slideshow-container">
+      <div class="slide fade"><img src="image/image10.jpg" alt="Cabinet dentaire 1"></div>
+      <div class="slide fade"><img src="image/image11.jpeg" alt="Cabinet dentaire 2"></div>
+      <div class="slide fade"><img src="image/image12.jpg" alt="Cabinet dentaire 3"></div>
+      <div class="slide fade"><img src="image/image13.jpg" alt="Cabinet dentaire 4"></div>
+    </div>
+    <div class="accueil-content">
+      <h1 class="main-title">Un sourire éclatant, une santé dentaire optimale</h1>
+      <p class="subtitle">Bienvenue au Cabinet Dentaire Hilaire, votre référence à Abidjan pour des soins modernes, humains et personnalisés.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section services-section">
+    <h2 class="section-title">Nos Services</h2>
+    <div class="services-grid">
+      <div class="service-card" data-anim>
+        <img src="image/image14.jpg" alt="Consultation dentaire" />
+        <h3>Consultation & Diagnostic</h3>
+        <p>Évaluation complète de votre santé bucco-dentaire.</p>
+      </div>
+      <div class="service-card" data-anim>
+        <img src="image/image15.avif" alt="Soins préventifs" />
+        <h3>Soins Préventifs</h3>
+        <p>Détartrage, scellement, conseils d’hygiène personnalisés.</p>
+      </div>
+      <div class="service-card" data-anim>
+        <img src="image/image16.jpg" alt="Blanchiment dentaire" />
+        <h3>Blanchiment</h3>
+        <p>Des dents plus blanches, en toute sécurité.</p>
+      </div>
+      <div class="service-card" data-anim>
+        <img src="image/image17.jpg" alt="Orthodontie" />
+        <h3>Orthodontie</h3>
+        <p>Appareils fixes et amovibles pour enfants et adultes.</p>
+      </div>
+      <div class="service-card" data-anim>
+        <img src="image/image18.jpg" alt="Implants dentaires" />
+        <h3>Implants</h3>
+        <p>Remplacement durable et esthétique des dents manquantes.</p>
+      </div>
+      <div class="service-card" data-anim>
+        <img src="image/image19.jpg" alt="Soins esthétiques" />
+        <h3>Soins Esthétiques</h3>
+        <p>Facettes, composites, relooking du sourire.</p>
+      </div>
+      <div class="service-card" data-anim>
+        <img src="image/image20.jpg" alt="Urgences dentaires" />
+        <h3>Urgences</h3>
+        <p>Prise en charge rapide des douleurs et traumatismes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Notre Équipe -->
+  <section id="equipe" class="section equipe-section">
+    <h2 class="section-title">Notre Équipe</h2>
+    <div class="equipe-grid">
+      <!-- À compléter avec vos images et infos -->
+      <div class="equipe-card" data-anim>
+        <img src="image/image21.jpg" alt="Dr. Hilaire, Chirurgien-dentiste" />
+        <h3>Dr. Hilaire</h3>
+        <p>Chirurgien-dentiste</p>
+      </div>
+      <div class="equipe-card" data-anim>
+        <img src="image/image22.jpg" alt="Assistante dentaire" />
+        <h3>Marie</h3>
+        <p>Assistante dentaire</p>
+      </div>
+      <div class="equipe-card" data-anim>
+        <img src="image/image23.jpg" alt="Hygiéniste dentaire" />
+        <h3>Paul</h3>
+        <p>Hygiéniste</p>
+      </div>
+      <!-- Ajoutez d'autres membres ici -->
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact-section">
+    <h2 class="section-title">Contact & Rendez-vous</h2>
+    <div class="contact-content">
+      <div class="map-form">
+        <iframe src="https://www.google.com/maps?q=AIBF,+Abidjan,+Treichville,+Côte+d’Ivoire&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <form class="contact-form" autocomplete="off">
+          <input type="text" name="nom" placeholder="Nom" required />
+          <input type="tel" name="telephone" placeholder="Téléphone" required pattern="[0-9+ ]{8,}" />
+          <input type="date" name="date" required />
+          <input type="time" name="heure" required />
+          <textarea name="message" placeholder="Votre message" required></textarea>
+          <button type="submit">Prendre rendez-vous</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-info">
+        <p><strong>Email :</strong> contact@cabinet-hilaire.ci</p>
+        <p><strong>Tél :</strong> +225 01 23 45 67 89</p>
+        <p><strong>WhatsApp :</strong> +225 07 89 65 43 21</p>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook" class="social-icon"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook"></a>
+        <a href="#" aria-label="WhatsApp" class="social-icon"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp"></a>
+        <a href="mailto:contact@cabinet-hilaire.ci" aria-label="Email" class="social-icon"><img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/maildotru.svg" alt="Email"></a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2025 Cabinet Dentaire Hilaire. Tous droits réservés.</div>
+  </footer>
+</body>
+</html>
